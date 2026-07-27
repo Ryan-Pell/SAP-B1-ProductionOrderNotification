@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\notifyicon\\notifyiconviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:notifyicon\\notifyiconviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\context\\sapdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:context\\sapdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\notifyicon\\notifyiconresource.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:notifyicon\\notifyiconresource.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\context\\sap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:context\\sap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|c:\\users\\ryanpell\\source\\repos\\ryan-pell\\productionordernotification\\productionordernotification.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6D3FFCE0-1906-4B04-0A03-34A053798B98}|ProductionOrderNotification.csproj|solutionrelative:productionordernotification.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAIYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-27T15:22:08.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotifyIconViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\NotifyIcon\\NotifyIconViewModel.cs",
+              "RelativeDocumentMoniker": "NotifyIcon\\NotifyIconViewModel.cs",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\NotifyIcon\\NotifyIconViewModel.cs",
+              "RelativeToolTip": "NotifyIcon\\NotifyIconViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T14:50:29.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SapDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\Context\\SapDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\SapDbContext.cs",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\Context\\SapDbContext.cs",
+              "RelativeToolTip": "Context\\SapDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T14:29:26.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-27T14:20:42.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T14:17:43.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotifyIconResource.xaml",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\NotifyIcon\\NotifyIconResource.xaml",
+              "RelativeDocumentMoniker": "NotifyIcon\\NotifyIconResource.xaml",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\NotifyIcon\\NotifyIconResource.xaml",
+              "RelativeToolTip": "NotifyIcon\\NotifyIconResource.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-27T14:18:13.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SAP.cs",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\Context\\SAP.cs",
+              "RelativeDocumentMoniker": "Context\\SAP.cs",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\Context\\SAP.cs",
+              "RelativeToolTip": "Context\\SAP.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwCMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T14:13:29.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-27T14:11:29.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductionOrderNotification",
+              "DocumentMoniker": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\ProductionOrderNotification.csproj",
+              "RelativeDocumentMoniker": "ProductionOrderNotification.csproj",
+              "ToolTip": "C:\\Users\\ryanpell\\source\\repos\\Ryan-Pell\\ProductionOrderNotification\\ProductionOrderNotification.csproj",
+              "RelativeToolTip": "ProductionOrderNotification.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-27T14:10:28.477Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
